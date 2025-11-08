@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Turisync — Turismo inteligente</title>
+  <meta name="description" content="Turisync — app de turismo para gestionar y visualizar puntos turísticos con sincronización automática y caché" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+        <div class="brand">
+            <img src="imgs\LOGO.png" alt="Logo Turisync" class="logo-img" />
+            <div>
+                <h1>Turisync</h1>
+                <p class="tag">App de turismo inteligente — puntos turísticos sincronizados y offline</p>
+            </div>
+       </div>
+
+
+      <p class="lead">
+        Visualiza y gestiona puntos turísticos desde una base de datos; caché local para uso offline y subida automática mediante formulario.
+      </p>
+
+      <div class="cta">
+        <a class="btn" href="#features">Funcionalidades</a>
+        <a class="btn ghost" href="#screens">Capturas</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section id="features" class="card-grid">
+      <article class="card">
+        <h3>Sincronización</h3>
+        <p>Descarga automática de puntos turísticos desde Supabase y guardado en caché local para navegación offline.</p>
+      </article>
+      <article class="card">
+        <h3>Editor web</h3>
+        <p>Formulario web para que el cliente suba nuevos puntos (nombre, info, imagen, categoría, coordenadas).</p>
+      </article>
+      <article class="card">
+        <h3>Mapa interactivo</h3>
+        <p>Mapa con marcadores, tooltips, búsqueda de ciudad y centrado automático en la ubicación del usuario.</p>
+      </article>
+      <article class="card">
+        <h3>Accesibilidad</h3>
+        <p>Diseño responsive, lectura por voz (TTS) y enlace directo a Google Maps.</p>
+      </article>
+    </section>
+
+    <section id="video" class="section">
+      <h3>Demo</h3>
+      <div class="video-container">
+        <video controls>
+          <source src="imgs\Video.mp4" type="video/mp4">
+          Tu navegador no soporta la reproducción de video.
+        </video>
+      </div>
+    </section>
+
+    <section id="screens" class="section">
+      <h3>Capturas de la aplicación</h3>
+      <div class="gallery">
+        <img src="imgs/Principal.png" alt="Pantalla principal" />
+        <img src="imgs/Castillo.png" alt="Vista de castillo" />
+        <img src="imgs/CastilloInfo.png" alt="Detalle de punto turístico" />
+      </div>
+    </section>
+
+    <!-- NUEVA SECCIÓN -->
+    <section id="formulario" class="section">
+    
+      <div class="form-image-container">
+        <img src="imgs/Formulario.png" alt="Formulario de cliente para añadir puntos turísticos" />
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      
+      <p>Luis Guerrero —
+        <a href="https://github.com/lguerreromendez" target="_blank" rel="noopener">GitHub</a> •
+        <a href="https://www.linkedin.com/in/luis-guerrero-m%C3%A9ndez-903ab1266/" target="_blank" rel="noopener">LinkedIn</a>
+      </p>
+    </section>
+
+    <footer class="footer">
+      <small>© <span id="year"></span> Turisync — Proyecto de demostración</small>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
